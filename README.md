@@ -1,0 +1,2 @@
+# SmartContactManger
+for learning
